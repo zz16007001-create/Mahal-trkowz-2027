@@ -10,7 +10,6 @@ import { Modal } from '../../components/ui/Modal';
 import { Spinner } from '../../components/ui/Spinner';
 import {
   Settings as SettingsIcon,
-  Store,
   Wallet,
   Sliders,
   DollarSign,
@@ -273,7 +272,7 @@ export const SettingsPage: React.FC = () => {
       {/* 1. بيانات المحل */}
       <CollapsibleSection
         title="بيانات المحل الأساسية"
-        icon={<Store className="w-4 h-4 text-brand-600" />}
+        icon={<img src={`${import.meta.env.BASE_URL}icons/icon-192x192.png`} alt="شوزي" className="w-5 h-5 rounded-md object-cover" />}
       >
         <div className="grid grid-cols-2 gap-2.5">
           <Input

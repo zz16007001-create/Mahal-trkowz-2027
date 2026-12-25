@@ -5,7 +5,7 @@ import { isFirebaseConfigured } from '../../lib/firebase';
 import { Button } from '../../components/ui/Button';
 import { Input } from '../../components/ui/Input';
 import { Card } from '../../components/ui/Card';
-import { Lock, Mail, Store, AlertCircle, CheckCircle2, ArrowRight } from 'lucide-react';
+import { Lock, Mail, AlertCircle, CheckCircle2, ArrowRight } from 'lucide-react';
 
 export const LoginPage: React.FC = () => {
   const navigate = useNavigate();
@@ -89,10 +89,12 @@ export const LoginPage: React.FC = () => {
     <div className="min-h-screen bg-page flex flex-col">
       {/* القسم العلوي الأخضر الغامق */}
       <div className="bg-gradient-to-b from-brand-600 to-brand-700 pt-10 pb-20 px-4 text-center text-white">
-        <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-accent-500 text-brand-900 mb-3 shadow-md">
-          <Store className="w-8 h-8" />
-        </div>
-        <h1 className="text-2xl font-bold text-white tracking-tight">نظام محلي</h1>
+        <img
+          src={`${import.meta.env.BASE_URL}icons/icon-192x192.png`}
+          alt="شوزي"
+          className="inline-block w-20 h-20 rounded-3xl object-cover mb-3 shadow-md"
+        />
+        <h1 className="text-2xl font-bold text-white tracking-tight">شوزي</h1>
         <p className="text-sm text-brand-100 mt-1">إدارة مبيعات ومخزون الأحذية والشنط</p>
       </div>
 

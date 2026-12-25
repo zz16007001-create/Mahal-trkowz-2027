@@ -103,7 +103,7 @@ export const LabelPrintModal: React.FC<LabelPrintModalProps> = ({
           <div className="p-3 bg-slate-50 border border-slate-200 rounded-xl space-y-3">
             <div className="flex items-center justify-between">
               <span className="text-xs font-bold text-slate-700 flex items-center gap-1.5">
-                <Tag className="w-4 h-4 text-[#14b8a6]" />
+                <Tag className="w-4 h-4 text-[#3F7869]" />
                 <span>إظهار سعر البيع على الملصق:</span>
               </span>
 
@@ -111,7 +111,7 @@ export const LabelPrintModal: React.FC<LabelPrintModalProps> = ({
                 type="button"
                 onClick={() => setShowPrice(!showPrice)}
                 className={`relative inline-flex h-5 w-9 shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none ${
-                  showPrice ? 'bg-[#14b8a6]' : 'bg-slate-300'
+                  showPrice ? 'bg-[#3F7869]' : 'bg-slate-300'
                 }`}
               >
                 <span
@@ -163,7 +163,7 @@ export const LabelPrintModal: React.FC<LabelPrintModalProps> = ({
           <div>
             <div className="flex items-center justify-between text-xs font-bold text-slate-700 mb-2">
               <span className="flex items-center gap-1.5">
-                <Eye className="w-4 h-4 text-[#14b8a6]" />
+                <Eye className="w-4 h-4 text-[#3F7869]" />
                 <span>معاينة الملصق (إجمالي الملصقات: {labelsToPrint.length}):</span>
               </span>
             </div>

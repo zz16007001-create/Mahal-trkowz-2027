@@ -11,7 +11,6 @@ import {
   BarChart3,
   Settings as SettingsIcon,
   LogOut,
-  Store,
   Menu,
   X,
   Camera,
@@ -251,12 +250,14 @@ const AppShellContent: React.FC = () => {
       {/* Top Header */}
       <header className="sticky top-0 z-30 bg-brand-600 border-b border-brand-700 text-white px-4 lg:px-6 h-16 flex items-center justify-between shadow-2xs print:hidden">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-accent-500 text-brand-900 flex items-center justify-center shadow-sm">
-            <Store className="w-5 h-5" />
-          </div>
+          <img
+            src={`${import.meta.env.BASE_URL}icons/icon-192x192.png`}
+            alt="شوزي"
+            className="w-10 h-10 rounded-xl object-cover shadow-sm"
+          />
           <div>
             <h1 className="font-bold text-base lg:text-lg text-white leading-tight">
-              محلي
+              شوزي
             </h1>
             <p className="text-[11px] text-brand-100 hidden sm:block">
               نظام إدارة المبيعات والمخزون
